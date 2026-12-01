@@ -44,7 +44,7 @@ export default function ProposalsPage({ dark }: Props) {
 
   function simulateVote(id: string) {
     const otherVoter = "0xSIM-" + crypto.randomUUID();
-    vote(id, Math.random() > 0.3, otherVoter);
+    vote(id, true, otherVoter);
   }
 
   return (
